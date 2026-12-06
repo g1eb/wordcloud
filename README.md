@@ -6,7 +6,7 @@ Based on wordcloud layout by Jason Davies, [wordcloud](https://www.jasondavies.c
 Algorithm due to Jonathan Feinberg, [wordle](http://static.mrfeinberg.com/bv_ch03.pdf)  
 
 ## Demo
-Click <a href="https://rawgit.com/g1eb/wordcloud/master/" target="_blank">here</a> for a live demo.
+Click <a href="https://g1eb.github.io/wordcloud/" target="_blank">here</a> for a live demo.
 
 ## Usage
 
