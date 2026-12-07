@@ -1,5 +1,7 @@
 # A quick and dirty wordcloud generator.
 
+[![A quick and dirty wordcloud generator: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/wordcloud/)
+
 You have a large text file and you need a wordcloud? Look no further!
 
 Based on wordcloud layout by Jason Davies, [wordcloud](https://www.jasondavies.com/wordcloud/)  
